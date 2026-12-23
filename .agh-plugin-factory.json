@@ -1,8 +1,10 @@
 {
   "managedBy": "agh-plugin-factory",
-  "phase": "initializing",
   "packageName": "agh-dl-server",
+  "version": "0.10.9",
   "canonicalId": "npm:dsh-dl-server@0.10.9",
+  "originRepo": "Jestions-dev/dsh-download-server",
   "sourceDigest": "sha256:258995d9480ebc3125289f202da8b0b69db538601eed319c2afb46a2b39c32e7",
-  "candidateDigest": "sha256:6047a36b320cb36eb47e90374b62b159a5d3f4f6fdedafe035bc5f95ef4e8e5e"
+  "candidateDigest": "sha256:6047a36b320cb36eb47e90374b62b159a5d3f4f6fdedafe035bc5f95ef4e8e5e",
+  "updatedAt": "2026-12-23T13:56:37.757Z"
 }

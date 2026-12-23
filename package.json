@@ -1,0 +1,53 @@
+{
+  "name": "agh-dl-server",
+  "version": "0.10.9",
+  "description": "DLS — a global, session-aware, persistent download queue for Agnes Harness.",
+  "type": "module",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "lib",
+    "LICENSE",
+    "README.md",
+    "assets/icon.png"
+  ],
+  "icon": "assets/icon.png",
+  "keywords": [
+    "agnes-plugin",
+    "download",
+    "downloader",
+    "queue",
+    "segmented",
+    "resume",
+    "torrent",
+    "dls"
+  ],
+  "author": "Jestions",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jestions-dev/dsh-download-server.git"
+  },
+  "engines": {
+    "node": ">=20",
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "dependencies": {
+    "undici": "^8.14.1",
+    "zod": "^4.4.3"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  }
+}
