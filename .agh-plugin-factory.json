@@ -1,0 +1,8 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "phase": "initializing",
+  "packageName": "agh-dl-server",
+  "canonicalId": "npm:dsh-dl-server@0.10.9",
+  "sourceDigest": "sha256:258995d9480ebc3125289f202da8b0b69db538601eed319c2afb46a2b39c32e7",
+  "candidateDigest": "sha256:6047a36b320cb36eb47e90374b62b159a5d3f4f6fdedafe035bc5f95ef4e8e5e"
+}
